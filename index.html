@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portofolio</title>
+
+  <!-- font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="#">My<span>Portfolio</span></a>
+
+      <!-- checkbox-hamburger (no JS) -->
+      <input type="checkbox" id="nav-check" class="nav-check" aria-hidden="true">
+      <label for="nav-check" class="nav-toggle" aria-hidden="true" title="Buka menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </label>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skill</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero animate" style="--d:0.08s" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-title">Halo, saya <span>Muhamad Rasha Anindra</span></h1>
+          <p class="lead">Programmer junior</p>
+          <a class="btn" href="#projects">Lihat Project</a>
+        </div>
+
+        <div class="hero-image" aria-hidden="true">
+          <img src="saya.jpg" alt="Foto profil" class="avatar-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about animate" style="--d:0.28s" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title">Identitas</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Tentang Saya.</p>
+            <ul class="info-list">
+              <li>Saya adalah siswa kelas 10 SMK Citra Negara dengan jurusan PPLG.
+                Saya tertarik mempelajari pemrograman, desain web, dan pembuatan aplikasi.
+                Saat ini saya sedang belajar dasar HTML, CSS, serta pembuatan website sederhana.
+                Saya ingin terus berkembang dan menjadi seorang programmer yang mahir.</li>
+            </ul>
+          </div>
+
+          <div class="about-skills">
+            <h3>Ringkasan</h3>
+            <p class="muted">Sedang mengembangkan skill HTML dan CSS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS (DIUBAH: teks saja, tanpa progress bar) -->
+    <section id="skills" class="skills animate" style="--d:0.48s" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Skill</h2>
+
+        <!-- sederhana: hanya teks skill, mudah dijelaskan -->
+        <ul class="skills-list-text">
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS (diperbaiki agar 4 item sejajar rapi di layar besar) -->
+    <section id="projects" class="projects animate" style="--d:0.68s" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title">Project</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="dashboard.jpg" alt="Project 1" class="project-thumb">
+            <h3>Project Satu</h3>
+            <p>Membuat dashboard.</p>
+            <a class="link" href="#">Lihat</a>
+          </article>
+
+          <article class="project-card">
+            <img src="gndm.jpg" alt="Project 2" class="project-thumb">
+            <h3>Project Dua</h3>
+            <p>Merakit gundam.</p>
+            <a class="link" href="#">Lihat</a>
+          </article>
+
+          <article class="project-card">
+            <img src="kuropi.png" alt="Project 3" class="project-thumb">
+            <h3>Project Tiga</h3>
+            <p>Membuat animasi dengan HTML dan CSS.</p>
+            <a class="link" href="#">Lihat</a>
+          </article>
+
+          <article class="project-card">
+            <img src="tokped.png" alt="Project 4" class="project-thumb">
+            <h3>Project Empat</h3>
+            <p>Membuat login replika tokopedia.</p>
+            <a class="link" href="#">Lihat</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact animate" style="--d:0.88s" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <div class="contact-form">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <form action="#" method="post" novalidate>
+            <label><span>Nama</span><input type="text" name="name" required></label>
+            <label><span>Email</span><input type="email" name="email" required></label>
+            <label><span>Pesan</span><textarea name="message" rows="4" required></textarea></label>
+            <button class="btn" type="submit">Kirim</button>
+          </form>
+        </div>
+
+        <aside class="contact-info" aria-labelledby="contact-title">
+          <h3>Info</h3>
+          <p>Email: muhammad.rshy@gmail.com
+            <br>Instagram: @muhamadrashaa
+            <br>GitHub: RenBaeBo
+          </p>
+        </aside>
+
+        <div class="social-links">
+          <a href="mailto:muhammad.rshy@mail.com" class="social-btn">Email</a>
+          <a href="https://github.com/RenBaeBo" target="_blank" class="social-btn">GitHub</a>
+          <a href="https://instagram.com/muhamadrashaa" target="_blank" class="social-btn">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="yr">2025</span> Muhamad Rasha Anindra.</p>
+    </div>
+  </footer>
+</body>
+</html>
